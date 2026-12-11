@@ -32,8 +32,7 @@
 
 </td>
 <td align="center" valign="middle" width="170">
-<h1>🎀<br/>💻</h1>
-<sub>✦ code & gloss ✦</sub>
+<img width="150" src="./pc-laco.svg" alt="Notebook rosa com laço" />
 </td>
 </tr>
 </table>
