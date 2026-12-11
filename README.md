@@ -3,7 +3,8 @@
   <br/>
   <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=22&duration=3000&pause=1000&color=F48FB1&center=true&vCenter=true&width=550&lines=Oii%2C+seja+bem-vindo(a)!+%F0%9F%8E%80;Estudante+de+Inform%C3%A1tica+%F0%9F%92%BB;Apaixonada+por+Banco+de+Dados+%F0%9F%97%84%EF%B8%8F;Sempre+aprendendo+e+evoluindo+%E2%9C%A8" alt="Frases de apresentação" />
   <br/><br/>
-  <img src="https://komarev.com/ghpvc/?username=hadassamicaele&color=f48fb1&style=for-the-badge&label=VISITAS" alt="Visitas no perfil" />
+  <img src="https://img.shields.io/github/followers/hadassamicaele?style=for-the-badge&color=f48fb1&labelColor=d87093&label=SEGUIDORES" alt="Seguidores" />
+  <img src="https://img.shields.io/badge/IFCE-Maranguape-f48fb1?style=for-the-badge&labelColor=d87093" alt="IFCE Maranguape" />
   <br/><br/>
   🎀 💗 🩰 🌷 💻 🌷 🩰 💗 🎀
 </div>
@@ -12,9 +13,11 @@
 
 <div align="center"><img src="https://img.shields.io/badge/💌_Sobre%20mim-F48FB1?style=for-the-badge&logoColor=white" alt="Sobre mim" /></div>
 
-<table align="center" border="0" cellspacing="0" cellpadding="0">
-<tr>
-<td valign="middle">
+<div align="center">
+<img width="150" src="./pc-laco.svg" alt="Notebook rosa com laço" />
+</div>
+
+<div align="center">
 
 🌷 Oii! Meu nome é **Hadassa Micaele**!
 
@@ -30,12 +33,7 @@
 
 🦋 Meu objetivo é aprender cada vez mais, criar projetos incríveis e evoluir constantemente na área da tecnologia.
 
-</td>
-<td align="center" valign="middle" width="170">
-<img width="150" src="./pc-laco.svg" alt="Notebook rosa com laço" />
-</td>
-</tr>
-</table>
+</div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=ffb6d9&height=3" width="100%" alt="" />
 
@@ -47,14 +45,14 @@
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Java-ffd6e7?style=for-the-badge&logo=openjdk&logoColor=black" alt="Java"/>
-<img src="https://img.shields.io/badge/HTML5-ffc1dc?style=for-the-badge&logo=html5&logoColor=black" alt="HTML5"/>
-<img src="https://img.shields.io/badge/CSS3-ffb6d9?style=for-the-badge&logo=css3&logoColor=black" alt="CSS3"/>
-<img src="https://img.shields.io/badge/Python-f9c6dc?style=for-the-badge&logo=python&logoColor=black" alt="Python"/>
-<img src="https://img.shields.io/badge/Linux-ffe0ed?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
-<img src="https://img.shields.io/badge/Git-ffc1dc?style=for-the-badge&logo=git&logoColor=black" alt="Git"/>
-<img src="https://img.shields.io/badge/GitHub-ffd6e7?style=for-the-badge&logo=github&logoColor=black" alt="GitHub"/>
-<img src="https://img.shields.io/badge/🗄️_Banco%20de%20Dados-f9c6dc?style=for-the-badge&logoColor=black" alt="Banco de Dados"/>
+<img src="https://img.shields.io/badge/Java-f48fb1?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
+<img src="https://img.shields.io/badge/HTML5-ec7fa9?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
+<img src="https://img.shields.io/badge/CSS3-e88bb5?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
+<img src="https://img.shields.io/badge/Python-f06292?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/Linux-ec7fa9?style=for-the-badge&logo=linux&logoColor=white" alt="Linux"/>
+<img src="https://img.shields.io/badge/Git-f48fb1?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+<img src="https://img.shields.io/badge/GitHub-e88bb5?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/🗄️_Banco%20de%20Dados-f06292?style=for-the-badge&logoColor=white" alt="Banco de Dados"/>
 
 </div>
 
@@ -98,7 +96,7 @@ Faço parte da **Carroll Studios** ✦ a startup fictícia da nossa turma no IFC
 
 Um app para organizar contatos, com os favoritos exibidos em forma de constelação.
 
-<img src="https://img.shields.io/badge/🗄️_Banco%20de%20Dados-ffd6e7?style=flat-square&logoColor=black" alt="Banco de Dados" />
+<img src="https://img.shields.io/badge/🗄️_Banco%20de%20Dados-ec7fa9?style=flat-square&logoColor=white" alt="Banco de Dados" />
 
 <a href="https://github.com/CarrollStudios/02-agenda-contatos"><img src="https://img.shields.io/badge/Ver%20reposit%C3%B3rio-d87093?style=flat-square&logo=github&logoColor=white" alt="Repositório da Agenda de Contatos" /></a>
 
@@ -109,7 +107,7 @@ Um app para organizar contatos, com os favoritos exibidos em forma de constelaç
 
 Um jogo educativo: a nave se quebra no espaço e é preciso reconstruí-la resolvendo puzzles.
 
-<img src="https://img.shields.io/badge/🗄️_Banco%20de%20Dados-ffc1dc?style=flat-square&logoColor=black" alt="Banco de Dados" />
+<img src="https://img.shields.io/badge/🗄️_Banco%20de%20Dados-ec7fa9?style=flat-square&logoColor=white" alt="Banco de Dados" />
 
 <a href="https://github.com/CarrollStudios/03-professor-rogerio-fora-de-orbita"><img src="https://img.shields.io/badge/Ver%20reposit%C3%B3rio-d87093?style=flat-square&logo=github&logoColor=white" alt="Repositório do jogo Professor Rogério Fora de Órbita" /></a>
 
@@ -120,7 +118,7 @@ Um jogo educativo: a nave se quebra no espaço e é preciso reconstruí-la resol
 
 Um sistema de autenticação para cadastro e acesso de usuários.
 
-<img src="https://img.shields.io/badge/🗄️_Banco%20de%20Dados-ffb6d9?style=flat-square&logoColor=black" alt="Banco de Dados" />
+<img src="https://img.shields.io/badge/🗄️_Banco%20de%20Dados-ec7fa9?style=flat-square&logoColor=white" alt="Banco de Dados" />
 
 <a href="https://github.com/CarrollStudios/01-sistema-login"><img src="https://img.shields.io/badge/Ver%20reposit%C3%B3rio-d87093?style=flat-square&logo=github&logoColor=white" alt="Repositório do Sistema de Login" /></a>
 
@@ -162,38 +160,21 @@ Um sistema de autenticação para cadastro e acesso de usuários.
 
 <div align="center">
 
-<img height="165em" src="https://github-readme-stats.vercel.app/api?username=hadassamicaele&show_icons=true&count_private=true&hide_border=true&bg_color=fff0f6&title_color=d87093&icon_color=ec9ab9&text_color=8b5d70&rank_icon=github" alt="Estatísticas do GitHub"/>
-<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hadassamicaele&layout=compact&hide_border=true&bg_color=fff0f6&title_color=d87093&text_color=8b5d70" alt="Linguagens mais usadas"/>
-
-<br/>
-
 <img src="https://streak-stats.demolab.com?user=hadassamicaele&theme=transparent&hide_border=true&ring=e88bb5&fire=f48fb1&currStreakLabel=d87093&sideLabels=d87093&currStreakNum=8b5d70&sideNums=8b5d70&dates=bd8fa3" alt="Sequência de contribuições"/>
 
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=ffb6d9&height=3" width="100%" alt="" />
+
+<div align="center"><img src="https://img.shields.io/badge/💌_Um%20pouquinho%20de%20inspira%C3%A7%C3%A3o-F48FB1?style=for-the-badge&logoColor=white" alt="Inspiração" /></div>
+
+<div align="center">
+
+*"Cada linha de código é um passo a mais em direção aos meus sonhos."*
+
+**— Hadassa Micaele** 💗
+
 <br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=hadassamicaele&bg_color=fff0f6&color=d87093&line=ec9ab9&point=d87093&area=true&hide_border=true" width="95%" alt="Gráfico de atividade"/>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=ffb6d9&height=3" width="100%" alt="" />
-
-<div align="center"><img src="https://img.shields.io/badge/🏆_Conquistas-F48FB1?style=for-the-badge&logoColor=white" alt="Conquistas" /></div>
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=hadassamicaele&theme=flat&no-frame=true&no-bg=true&row=1&column=4&margin-w=10" alt="Troféus do GitHub"/>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=ffb6d9&height=3" width="100%" alt="" />
-
-<div align="center"><img src="https://img.shields.io/badge/💌_Um%20pouquinho%20de%20inspira%C3%A7%C3%A3o-F9A8D4?style=for-the-badge&logoColor=white" alt="Inspiração" /></div>
-
-<div align="center">
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=light&quote=Cada%20linha%20de%20c%C3%B3digo%20%C3%A9%20um%20passo%20a%20mais%20em%20dire%C3%A7%C3%A3o%20aos%20meus%20sonhos.&author=Hadassa%20Micaele" alt="Citação"/>
-
-<br/><br/>
 
 💄 ⋆｡°✩ 🎀 ✩°｡⋆ 💻 ⋆｡°✩ 🌷 ✩°｡⋆ 💄
 
