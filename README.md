@@ -32,7 +32,8 @@
 
 </td>
 <td align="center" valign="middle" width="170">
-<img width="150" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbTh2N2F6bXg4cWF0dGxtczVyNGV5NmM1dTQ0MzhxajU3bXB5NG4xYiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/LMt9638dO8dftAjtco/giphy.gif" alt="GIF fofo" />
+<h1>🎀<br/>💻</h1>
+<sub>✦ code & gloss ✦</sub>
 </td>
 </tr>
 </table>
